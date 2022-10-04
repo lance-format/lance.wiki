@@ -1,7 +1,16 @@
 # How to Release
 
-* Manually trigger the "Create release commit" GHA using default input values
-* Create a release (From Lance repo home, click on "Releases" -> "Draft a new release" -> "Choose a tag" -> "v0.1.2" -> "Generate release notes" -> write up highlights -> "Publish release")
+* Manually trigger the "Create release commit" GHA using default input values <br>
+  This should create a new tag (<vM.m.p>). 
+
+* Create a release:
+ 1. From Lance repo home, click on "Releases" -> "Draft a new release" -> "Choose a tag"
+ 2. Choose the newly created tag
+ 3. Click on "Generate release notes"
+ 4. Write up some highlights and click on "Publish release"
+
 * Publishing the release should automatically trigger 2 additional GHA:
-  *  Publishing linux and intel mac wheels to pypi (6 total)
-  * add bumpversion to main to bump to v0.1.3.dev0
+  * Publishing linux and intel mac wheels to pypi (6 total)
+  * Add bumpversion to main to bump to <vM.m.(p+1).dev0>
+
+* For now, Lei needs to manually upload M1 wheels (and we don't have windows support yet)
