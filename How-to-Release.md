@@ -13,4 +13,15 @@
   * Publishing linux and intel mac wheels to pypi (6 total)
   * Add bumpversion to main to bump to <vM.m.(p+1).dev0>
 
-* For now, Lei needs to manually upload M1 wheels (and we don't have windows support yet)
+* For now, needs to manually upload M1/M2 wheels (and we don't have windows support yet)
+
+```shell
+# In the root directory of the project.
+cd /path/to/lance
+. ./venv/bin/activate
+python -m cibuildwheel --platform macos python
+
+# Upload to PyPI
+cd wheelhouse
+twine upload *.whl
+```
