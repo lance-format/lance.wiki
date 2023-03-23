@@ -6,9 +6,10 @@
 ### Execution Node Contract.
 
 
-|  Execution Node       | Input Schema | Output Schema |
-| ----------    | ----------| ------------|
-| Scan | N/A | `columns` |
-| Filter | any | `input schema` + `columns in filters` |
-| KNNFlatExec | any | `input schema` + `{"scores"}` |
-| KNNIndexExec | N/A | `{"score", "_rowid"}`
+|  Execution Node | Parameters | Input Schema | Output Schema |
+| ----------------| ---------- | -------------| --------------|
+| Scan   | `dataset`, `projected columns` | N/A | `projected columns` |
+| Filter | `input node`, `filter` | any | `input schema` + `columns in filters` |
+| Take | `input node`| any, must have a "_rowid" column | `input schema` minus `_rowid` | 
+| KNNFlatExec | `input node`, `query` | any | `input schema` + `{"scores"}` |
+| KNNIndexExec | `dataset` | N/A | `{"score", "_rowid"}`
