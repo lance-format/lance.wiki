@@ -1,5 +1,8 @@
 # How to Release
 
+* Run `cargo bump patch` (for patch releases) in both /rust and /python directories.
+* Create a new commit and tag it with the new version number
+* Push this to main
 * Manually trigger the "Create release commit" GHA using default input values <br>
   This should create a new tag (<vM.m.p>). 
 
