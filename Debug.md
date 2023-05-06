@@ -18,3 +18,22 @@ env DYLD_LIBRARY_PATH=/path/to/thirdparty/dist/lib:${DYLD_LIBRARY_PATH}
 $ lldb ./venv/bin/python
 (lldb) r script.py 
 ```
+
+## Performance Debugging
+
+First, install `flamegraph`
+
+```
+cargo install flamegraph
+```
+
+Install linux tools (pperf) on Ubuntu
+
+```
+sudo apt install linux-tools-common linux-tools-generic linux-tools-`uname -r`
+sudo sh -c "echo -1 >  /proc/sys/kernel/perf_event_paranoid"
+```
+
+```
+flamegraph -p <PID>
+```
