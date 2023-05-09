@@ -4,7 +4,19 @@
 
 * Run `cargo bump patch` (for patch releases) in **BOTH** `/rust` and `/python` directories.
 * Create a new commit and tag it with the new version number
+
+```sh
+git commit -m 'Bump to v0.x.x'
+git tag -v 0.x.x
+```
+
 * Push this to main
+
+```
+git push
+git push origin v0.x.x
+```
+
 * Wait for top of main to be green
 
 * Next create a release:
