@@ -2,17 +2,39 @@
 
 ## To build Lance
 
-On ubuntu
+On `Ubuntu 22.04`
 
 ```
 sudo apt install protobuf-compiler libssl-dev build-essential
 ```
 
-
 ```
 git checkout https://github.com/eto-ai/lance.git
 
-# Build rust
+# Build rust package
 cd rust
 cargo build
+
+# Run test
+cargo test
+
+# Run benchmarks
+cargo bench
 ```
+
+To build the `Pylance` package
+
+```
+cd python
+python3 -m venv venv
+. /venv/bin/activate
+
+pip install maturin
+
+# Build debug build
+maturin develop
+
+# Run pytest
+pytest python/tests/
+```
+
