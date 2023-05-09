@@ -8,6 +8,11 @@ On `Ubuntu 22.04`
 sudo apt install protobuf-compiler libssl-dev build-essential
 ```
 
+On Mac
+```
+brew install protobuf
+```
+
 ```
 git checkout https://github.com/eto-ai/lance.git
 
