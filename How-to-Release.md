@@ -11,7 +11,7 @@
  3. Click on "Generate release notes"
  4. Write up some highlights and click on "Publish release"
 
-* Publishing the release should automatically trigger GHA to publish linux (x86), windows (x86), and Mac (x86) wheels to papi
+* Publishing the release should automatically trigger GHA to publish linux (x86), windows (x86), and Mac (x86) wheels to pypi
   * These are Abi compatible from py38 so only one wheel is needed across multiple python versions
 
 * For now, manually do `cargo publish` from `/rust`
