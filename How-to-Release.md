@@ -7,7 +7,7 @@
 
 ```sh
 git commit -m 'Bump to v0.x.x'
-git tag -v 0.x.x
+git tag -v v0.x.x
 ```
 
 * Push this to main
