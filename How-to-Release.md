@@ -1,6 +1,6 @@
 # How to Release
 
-* If you have not installed `cargo-bump`, run `cargo add cargo-bump` first.
+* If you have not installed `cargo-bump`, run `cargo install cargo-bump` first.
 
 * Run `cargo bump patch` (for patch releases) in **BOTH** `/rust` and `/python` directories.
 * Create a new commit and tag it with the new version number
