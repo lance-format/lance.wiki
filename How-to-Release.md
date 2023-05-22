@@ -25,19 +25,7 @@ git push origin v0.x.x
  3. Click on "Generate release notes"
  4. Write up some highlights and click on "Publish release"
 
-* Publishing the release should automatically trigger GHA to publish linux (x86), windows (x86), and Mac (x86) wheels to pypi
+* Publishing the release should automatically trigger GHA to publish all wheels to pypi
   * These are Abi compatible from py38 so only one wheel is needed across multiple python versions
 
-* For now, manually do `cargo publish` from `/rust`
-* For now, manually upload arm64 Mac wheels (safest to start from clean repo clone and clean venv):
-
-```shell
-# from the root directory of the project:
-cd `python`
-
-# build the wheel
-maturin build -r
-
-# Upload to PyPI
-twine upload target/wheels/pylance-*.whl
-```
+* The release will also trigger automated release for Rust.
