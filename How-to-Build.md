@@ -5,7 +5,7 @@
 On `Ubuntu 22.04`
 
 ```
-sudo apt install protobuf-compiler libssl-dev build-essential
+sudo apt install protobuf-compiler libssl-dev build-essential pkg-config
 ```
 
 On Mac
