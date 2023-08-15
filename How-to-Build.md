@@ -37,7 +37,7 @@ python3 -m venv venv
 pip install maturin
 
 # Build debug build
-maturin develop
+maturin develop --extras tests
 
 # Run pytest
 pytest python/tests/
