@@ -35,3 +35,5 @@ Wait for top of main to be green before moving on.
 Publishing the release should automatically trigger GHA to publish all wheels to PyPI. These are Abi compatible from py38 so only one wheel is needed across multiple python versions
 
 The release will also trigger automated release for Rust.
+
+### Post an announcement on Discord, if it is a big release coordinate to have it highlighted on Twitter/LinkedIn.
