@@ -32,7 +32,7 @@ To build the `Pylance` package
 ```
 cd python
 python3 -m venv venv
-. /venv/bin/activate
+source venv/bin/activate
 
 pip install maturin
 
