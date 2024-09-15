@@ -14,7 +14,7 @@ brew install protobuf
 ```
 
 ```
-git checkout https://github.com/eto-ai/lance.git
+git checkout https://github.com/lancedb/lance.git
 
 # Build rust package
 cd rust
