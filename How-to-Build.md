@@ -43,3 +43,4 @@ maturin develop --extras tests
 pytest python/tests/
 ```
 
+If you get a `too many open files` error, try increasing the maximum number of open files with `ulimit -n 100000`
